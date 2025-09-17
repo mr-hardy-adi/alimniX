@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AluminX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Outfit", sans-serif;
+      font-optical-sizing: auto;
+ 
+    }
+    body{
+        color: #fff;
+       background-color: rgb(247, 241, 241);
+        display: grid;
+        grid-template-rows: 80px  1fr  auto;
+        grid-template-columns: 1fr;
+        min-height: 100vh;
+        grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+    }
+    header{
+        grid-area: header;
+    }
+
+
+    main{
+        grid-area: main;
+        color: #000;
+    }
+    footer{
+        grid-area: footer;
+       background: #000;
+       overflow: hidden;
+       color: white;
+    }
+
+
+.head{
+   background-color: #fff;
+    display: grid;
+    grid-template-columns: 20% 60% 20%;
+    grid-template-areas: 
+    "logo nav sign";
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    
+}
+.head a{
+    text-decoration: none;
+    
+    color:  #2C3E50;
+
+}
+.head .nav{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.logo
+{
+    grid-area: logo;
+}
+.nav{
+    grid-area: nav;
+}
+.sign{
+    grid-area: sign;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.sign button {
+    height: 32px;
+    padding: 0 16px;
+    background-color: #4CAF50;
+    color: white;
+    
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.sign button:hover {
+     background-color: #388E3C; /* Darker green on hover */
+    transform: scale(1.05);
+
+}
+         svg{
+            display: none;
+        }
+       
+    @media (max-width: 670px){
+        body{
+            grid-template-rows: 50px  1fr 900px;
+            grid-template-columns: 1fr;
+            grid-template-areas: 
+            "header"
+            "main"
+            "footer";
+            min-height: 100vh;
+        }
+
+
+
+        
+        .content{
+            position: relative;
+            bottom: 0px;
+        }
+
+
+        
+ 
+        
+        .sign button{
+             height: 28px;
+    padding: 0 14px;
+    background-color: #4CAF50;
+    color: white;
+    
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+        } header .logo h3{
+        font-size: 15px;
+    }
+  
+    }
+    @media (max-width: 638px){
+        .head .nav #a5{
+            display: none;
+        }.constainer{
+            position: relative;
+            top: -288px;
+        }
+      
+   
+    }
+      @media (max-width:520px){
+        .head .nav #a4{
+            display: none;
+        }.constainer{
+            position: relative;
+            top: -288px;
+        }
+         
+    }
+    @media (max-width : 392px){
+        .constainer{
+            position: relative;
+            top: -300px;
+        }
+    }
+    @media (max-width:420px){
+        .head .nav{
+            display: none;
+        }
+         svg{
+            display: block;
+            
+        }.constainer{
+            position: relative;
+            top: -288px;
+        }
+        .head{
+            grid-template-columns: 30% 40% 30%;
+        }
+       
+
+    }
+  
+
+    .asideNav{
+        position: fixed;
+         padding: 5px 1rem;
+        height: 100vh;
+        top: 0;
+        width: 200px;
+        background: black;
+        z-index: 10;
+        display: grid;
+        grid-template-rows: 50px auto;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "headName"
+        "main2";
+        
+    }
+    .headName{
+        grid-area: headName;
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+        color: white;
+    }
+    .main2{
+        grid-area: main2;
+        display: grid;
+        grid-template-rows: 80px 1fr;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "profile"
+        "navbarA";
+    }
+
+    .asideNav .main2 .profile{
+        grid-area: profile;
+        color: white;
+    }
+    .asideNav .main2 .navbarA{
+        grid-area: navbarA;
+    }
+
+.profile{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.navbarA {
+   
+    padding: 10px 5px;
+    
+}
+.navbarA ul{
+    list-style: none;
+    padding: px;
+  
+  border-radius: 5px;
+
+}
+.navbarA ul li a{
+ border-radius: .5rem;
+    padding: .85em;
+    text-decoration: none;
+   
+    display: flex;
+    align-items: center;
+    gap: 52em;
+    color: rgb(255, 255, 255);
+}
+.navbarA ul li a:hover{
+    height: 50px;
+    width: 100%;
+    background-color: rgb(49, 49, 49);
+    color: rgb(255, 255, 255);
+}
+   .asideNav .icon{
+    display: flex;
+    justify-content: space-around;
+    color: white
+   }
+
+   .contact{
+    position:relative;
+    bottom: -80px;
+    font-size: 10px;
+    font-weight: 2;
+    text-align: center;
+
+   }
+   .contact a{
+    color: #fff;
+    text-decoration: none;
+    
+   }
+   .headName button{
+    height: 20px;
+    width: 20px;
+    border-radius: 15px;
+    border: none;
+    background-color: #4CAF50;
+    color: white;
+   }
+
+   .headName button:hover{
+    background-color: rgb(243, 25, 25);
+   }
+   .hide{
+    display: none;
+   }
+
+  /*--hero--*/
+  .hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f")
+              no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top:0; left:0; right:0; bottom:0;
+  background: rgba(0,0,0,0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.hero-content button {
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: none;
+  background: #4CAF50;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-content button:hover {
+  background: #388E3C;
+}
+
+/*---footer--*/
+
+footer {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+
+
+/*---pro--*/
+/* Pro Section */
+/* Why India Wants AluminX Section */
+.pro {
+  padding: 60px 10%;
+  background: #f9f9f9;
+  text-align: center;
+  color: #2C3E50;
+}
+
+.pro h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  color: #4CAF50;
+}
+
+.pro-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.pro-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.pro-box:hover {
+  transform: translateY(-5px);
+}
+
+.pro-box h3 {
+  margin-bottom: 15px;
+  color: #2C3E50;
+  font-size: 1.3rem;
+}
+
+.pro-box p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+
+
+/*--third section why india??---*/
+
+/* Why India Needs AluminX */
+.why-india {
+  padding: 60px 8%;
+  background: #1a1a3a;
+  color: white;
+}
+
+.why-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+.why-text h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.why-text h2 span {
+  color: #e63946; /* red accent */
+}
+
+.why-text p {
+  line-height: 1.6;
+  color: #ddd;
+}
+
+.why-map {
+  background: #2a2a50;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+}
+
+.why-map img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.map-stats p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin: 5px 0;
+}
+
+.why-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  text-align: center;
+}
+
+.stat-box {
+  background: #2a2a50;
+  padding: 25px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+  transition: 300ms ease-in-out;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+}
+
+.stat-box i {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #4CAF50;
+}
+
+.stat-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.stat-box p {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .why-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+
+.why-map img {
+  max-width: 200px;
+  height: 200px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+
+
+/*-problem section--*/
+
+/* Problem Section */
+.problem {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #2a0066, #120033);
+  color: white;
+  text-align: center;
+}
+
+.problem h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+.problem h2 span {
+  background: #ffd633;
+  color: black;
+  padding: 5px 15px;
+  border-radius: 6px;
+}
+
+.problem-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 60px;
+}
+
+.problem-tags .tag {
+  background: white;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.problem-cta {
+  background: #111;
+  border-radius: 12px;
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.problem-cta .left h3 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.problem-cta .left form {
+  display: flex;
+  gap: 10px;
+}
+
+.problem-cta input {
+  padding: 12px 16px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  flex: 1;
+}
+
+.problem-cta button {
+  background: #ff0077;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.problem-cta button:hover {
+  background: #e6006c;
+}
+
+.problem-cta .right p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.stars {
+  font-size: 1.2rem;
+  color: gold;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .problem-cta {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .problem-cta .left h3 {
+    text-align: center;
+  }
+  .problem-cta .left form {
+    flex-direction: column;
+  }
+}
+
+
+
+
+
+/*--FAQ--*/
+
+
+/* FAQ Section */
+.faq {
+  padding: 80px 10%;
+  background: linear-gradient(135deg, #2a0066, #120033);
+  color: white;
+}
+
+.faq h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.faq-item h3 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.faq-item p {
+  font-size: 0.95rem;
+  color: #ddd;
+  line-height: 1.5;
+}
+
+/* Hover effect */
+.faq-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transition: 0.3s ease;
+}
+
+
+/*--footer--*/
+
+
+
+/* Footer */
+.footer {
+  background: #0d0d26;
+  color: white;
+  padding: 60px 10% 20px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-about h3 {
+  color: #4CAF50;
+  margin-bottom: 15px;
+}
+
+.footer-about p {
+  color: #ccc;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer-links h4,
+.footer-contact h4,
+.footer-newsletter h4 {
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.footer-links ul {
+  list-style: none;
+}
+
+.footer-links ul li {
+  margin-bottom: 8px;
+}
+
+.footer-links ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links ul li a:hover {
+  color: #4CAF50;
+}
+
+.footer-contact p {
+  font-size: 0.95rem;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+.social-icons a {
+  color: #ccc;
+  font-size: 1.2rem;
+  margin-right: 12px;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #4CAF50;
+}
+
+.footer-newsletter form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-newsletter input {
+  flex: 1;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+
+.footer-newsletter button {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.footer-newsletter button:hover {
+  background: #388E3C;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.1);
+  text-align: center;
+  padding-top: 15px;
+}
+
+.footer-bottom p {
+  font-size: 0.85rem;
+  color: #aaa;
+}
+
+/*--for content discription of 3 section-*/
+
+.hides{
+  display: none;
+}
+
+.discrip{
+  font-size: 14px;
+  color: #ffffffc9;
+}
+
+
+</style>
+<body>
+    <div class="asideNav hide" >
+ 
+    
+            <div class="headName"><h5 style="color: #4CAF50;">ALUMINX</h5> 
+            <button id="out">></button></div>
+            
+            <div class="main2">
+                 <br><br>
+                    <div class="profile">
+                        <div class="conta">
+                        <img src="ad.jpg" alt="" height="50px" width="50px" style="border-radius: 50%;"><br>
+                        <span style="font-size: 8px; opacity: 10; ">edit profile✏️</span>
+
+        </div>
+                     </div>
+                     <hr style="color: white;">
+                    <div class="navbarA">
+                        <ul>
+                            <li>
+                                 <a href="#">
+                                    Home
+                                 </a>
+                              
+                            </li>
+                            <li><a href="#">About</a></li>
+                            <li><a href="#">University Update</a></li>
+                            <li><a href="#">Events</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
+                        <div class="contact">
+    
+                        <h3>||contact us||</h3>
+                        
+                       <a href="#">facebook</a><br>
+                            <a href="#">github</a><br>
+                            <a href="#">instagram</a>
+                         <h3>||all rights riserved||</h3>
+                         <h4>|like|grow|comment|</h4>
+                                           </div>
+                                           </div>
+                        
+                                        
+            </div>
+    </div>
+
+    <header class="head">
+        <svg id="in" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg>
+        <div class="logo"><h3 style="color: black;">ALUMINX</h3></div>
+        <div class="nav">
+            <a href="#" id="a1">home</a>
+            <a href="#" id="a2">About</a>
+            <a href="#" id="a3">University Update</a>
+            <a href="#" id="a4">Events</a>
+            <a href="#" id="a5" >Contact</a>
+        </div>
+        <div class="sign"><button>Sign In</button></div>
+    </header>
+
+    <main>
+        <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to AluminX</h1>
+      <p>Your gateway to a world of opportunities and connections.<br>Join our vibrant community of alumni and stay connected with your alma mater.<br>Explore events, news, and resources tailored for you.</p>
+      <button>Get Started</button>
+    </div>
+  </section>
+
+<section class="pro">
+  <h2>Why India Wants AluminX</h2>
+  <div class="pro-container">
+    <div class="pro-box">
+      <h3>Connect Alumni Across India</h3>
+      <p>
+        With millions of graduates every year, India needs a platform that 
+        brings together alumni from diverse fields and institutions.
+      </p>
+    </div>
+
+    <div class="pro-box">
+      <h3>Boost Opportunities</h3>
+      <p>
+        AluminX helps alumni support students and professionals with 
+        internships, mentorships, and career growth opportunities.
+      </p>
+    </div>
+
+    <div class="pro-box">
+      <h3>Strengthen India’s Network</h3>
+      <p>
+        By uniting alumni, India can build a stronger innovation ecosystem, 
+        foster collaboration, and increase its global influence.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<section class="why-india">
+  <div class="why-container">
+    <!-- Left Content -->
+    <div class="why-text">
+      <h2>Why India Needs <span>AluminX</span>?</h2>
+      <p>
+        AluminX solves the data chaos, bridges the student–alumni gap, 
+        and unlocks opportunities in mentorship, networking, and donations. 
+        With regional language support, blockchain verification, 
+        and AI-powered mentorship, AluminX makes alumni relations 
+        accessible, inclusive, and future-ready.
+      </p>
+    </div>
+
+    <!-- Right Image/Map -->
+    <div class="why-map">
+      <img src="C:\Users\PRSU PRAYAGRAJ\Downloads\India-map-en.svg" alt="India Map" />
+      <div class="map-stats">
+        <p><strong>100M+</strong> Alumni across India</p>
+        <p><strong>80%</strong> Institutes lack structured alumni platforms</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats Cards -->
+  <div class="why-stats">
+    <div class="stat-box hoverme">
+      <i class="fa fa-graduation-cap"></i>
+      <h3>40M+</h3>
+      <p>Students in Higher Education</p>
+      <span class="discrip1 hides">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod fuga voluptatem nisi, suscipit neque unde distinctio. Rerum iure a dicta?</span>
+    </div>
+
+    <div class="stat-box hoverme1">
+      <i class="fa fa-link"></i>
+      <h3>80%</h3>
+      <p>Institutes lack structured alumni platforms</p>
+       <span class="discrip2 hides">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod fuga voluptatem nisi, suscipit neque unde distinctio. Rerum iure a dicta?</span>
+  
+    </div>
+
+    <div class="stat-box hoverme2">
+      <i class="fa fa-times-circle"></i>
+      <h3>75%</h3>
+      <p>Millions lost in mentorship & fundraising every year</p>
+       <span class="discrip3 hides">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod fuga voluptatem nisi, suscipit neque unde distinctio. Rerum iure a dicta?</span>
+  
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="problem">
+  <h2><span>?PROBLEM</span></h2>
+  
+  <div class="problem-tags">
+    <div class="tag">Mentorship Gap</div>
+    <div class="tag">No centralized alumni database</div>
+    <div class="tag">Weak engagement</div>
+    <div class="tag">Trust & Verification Issues</div>
+    <div class="tag">Missed opportunities</div>
+  </div>
+
+  <div class="problem-cta">
+    <div class="left">
+      <h3>Stay Connected.<br>Stay Empowered</h3>
+      <form>
+        <input type="email" placeholder="Enter your e-mail">
+        <button type="submit">Know more</button>
+      </form>
+    </div>
+    <div class="right">
+      <p>
+        AluminX transformed the way we engage with our alumni. 
+        Within 3 months, we saw 40% higher event participation 
+        and seamless mentorship matching.
+      </p>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="faq">
+  <h2>Frequently Asked Question</h2>
+
+  <div class="faq-item">
+    <h3>Q1. What is Aluminx?</h3>
+    <p>
+      Aluminx is an all-in-one digital alumni management platform that helps 
+      colleges and universities connect, engage, and grow their alumni community.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Q2. How is it different from LinkedIn or WhatsApp groups?</h3>
+    <p>
+      Unlike scattered platforms, Aluminx offers a centralized, verified, and secure 
+      system with mentorship matching, event management, donations, and real-time impact dashboards.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Q3. Do alumni need to pay to join?</h3>
+    <p>
+      Nope. Alumni can register free. Institutes can choose plans for advanced features.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>Q4. Does Aluminx provide mentorship features?</h3>
+    <p>
+      Yes. Our AI-based Smart Mentorship Matching pairs students with alumni 
+      based on career interests and goals.
+    </p>
+  </div>
+</section>
+
+
+
+
+    </main>
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Left Section -->
+    <div class="footer-about">
+      <h3>AluminX</h3>
+      <p>
+        AluminX is your trusted alumni engagement platform.  
+        Connecting students, alumni, and institutions to create  
+        opportunities, mentorship, and growth for the future.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Updates</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-contact">
+      <h4>Contact Us</h4>
+      <p>Email: support@aluminx.com</p>
+      <p>Phone: +91 98765 4***0</p>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h4>Stay Updated</h4>
+      <form>
+        <input type="email" placeholder="Enter your e-mail">
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 AluminX — All Rights Reserved</p>
+  </div>
+</footer>
+
+
+    <script>
+        let inBtn = document.querySelector("#in");
+        let outBtn = document.querySelector("#out");
+        let hide = document.querySelector(".hide");
+        
+       inBtn.addEventListener("click" , () => {
+        document.querySelector(".asideNav").classList.remove("hide");
+
+       });
+       outBtn.addEventListener("click", () => {
+        document.querySelector(".asideNav").classList.add("hide");
+       })
+
+       //for geting info
+       let hides = document.querySelector(".hides");
+       let onOff = true;
+       document.querySelector(".hoverme").addEventListener("click", () =>
+       {
+        if(onOff == true){
+        document.querySelector(".discrip1").classList.remove("hides");
+        document.querySelector(".discrip2").classList.remove("hides");
+        document.querySelector(".discrip3").classList.remove("hides");
+        onOff = false;
+        }else if(onOff == false){
+          document.querySelector(".discrip1").classList.add("hides");
+          document.querySelector(".discrip2").classList.add("hides");
+          document.querySelector(".discrip3").classList.add("hides");
+        onOff = true;
+        }
+      });
+
+      document.querySelector(".hoverme1").addEventListener("click", () =>
+       {
+        if(onOff == true){
+        document.querySelector(".discrip1").classList.remove("hides");
+        document.querySelector(".discrip2").classList.remove("hides");
+        document.querySelector(".discrip3").classList.remove("hides");
+        onOff = false;
+        }else if(onOff == false){
+          document.querySelector(".discrip1").classList.add("hides");
+          document.querySelector(".discrip2").classList.add("hides");
+          document.querySelector(".discrip3").classList.add("hides");
+        onOff = true;
+        }
+      });
+
+      document.querySelector(".hoverme2").addEventListener("click", () =>
+       {
+        if(onOff == true){
+        document.querySelector(".discrip1").classList.remove("hides");
+        document.querySelector(".discrip2").classList.remove("hides");
+        document.querySelector(".discrip3").classList.remove("hides");
+        onOff = false;
+        }else if(onOff == false){
+          document.querySelector(".discrip1").classList.add("hides");
+          document.querySelector(".discrip2").classList.add("hides");
+          document.querySelector(".discrip3").classList.add("hides");
+        onOff = true;
+        }
+      });
+
+    </script>
+</body>
+</html>
